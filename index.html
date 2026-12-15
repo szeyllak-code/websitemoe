@@ -1,0 +1,837 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merry Christmas Moe</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Quicksand:wght@400;500;600;700&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="sparkles" id="sparkles"></div>
+
+<!-- PASSWORD SCREEN -->
+<div id="lockScreen" class="lock-screen">
+    <div class="lock-card">
+
+        <div class="bow">🎀</div>
+        <div class="lock-tree">🎄</div>
+
+        <p class="eyebrow">KADO BUAT MOEI</p>
+
+        <h1>Merry <br> Christmas♡ </h1>
+
+        <p class="lock-description">
+            Tebak passwordnya
+        </p>
+
+        <form id="passwordForm">
+            <input
+                type="password"
+                id="password"
+                placeholder="Password legend"
+            >
+
+            <button class="unlock-button" type="submit">
+                Enter ♡
+            </button>
+        </form>
+
+        <p id="error"></p>
+
+        <div class="lock-bottom">
+            LOVE YOU NEMOLODON
+        </div>
+
+    </div>
+</div>
+
+
+<!-- MAIN WEBSITE -->
+<main id="mainContent" class="hidden">
+
+<!-- HOME PAGE -->
+<section id="home" class="page active">
+
+    <div class="top-note">
+        ✦ MERRY CHRISTMAS NEMO ✦
+    </div>
+
+    <!-- WELCOME -->
+    <section class="welcome">
+
+        <div class="welcome-decoration">❄</div>
+
+        <p class="eyebrow">DECEMBER 25, 2026</p>
+
+        <h1>Natal ke-2 sama moek</h1>
+
+        <p class="welcome-text">
+            Ga kerasa udah satu tahun beneran sama moe
+            <br>
+            Rewind satu tahun sama moekkk hehe
+        </p>
+
+        <div class="christmas-tree">🎄</div>
+
+        <div class="welcome-footer">
+            TURUNN
+        </div>
+
+    </section>
+
+
+    <!-- INTRO -->
+    <section class="intro">
+
+        <div class="intro-sticker">♡</div>
+
+        <p class="eyebrow">HIHIHI</p>
+
+        <h2>Hai bemoo</h2>
+
+        <p>
+            Aku buat ini website buat moekk, walau moei ga ngeayain natal, tapi aku mau moe ikut seneng di hari natal.
+            Kamu kan udah buat kalung waktu itu, jadi aku buat ini aja buat moei, kecil tapi semoga moe suka.❤️
+        </p>
+
+        <p class="handwritten">
+            JANGAN KANGEN YAYA LG LIBURAN HEHEHHE
+        </p>
+
+    </section>
+
+
+    <!-- MENU -->
+    <section class="menu-section">
+
+        <p class="eyebrow">Hadiah kecil buat kamu</p>
+
+        <h2>REWIND SATU TAHUN YAYA SAMA NEMO</h2>
+
+        <p class="menu-description">
+            BUKA SATU SATU.
+        </p>
+
+        <div class="menu-grid">
+
+            <button class="menu-card pink" onclick="showPage('letter')">
+                <span class="menu-icon">💌</span>
+                <span class="menu-title">Surat cintah</span>
+                <span class="menu-subtitle">Dari sze,</span>
+                <span class="menu-arrow">↗</span>
+            </button>
+
+            <button class="menu-card green" onclick="showPage('memories')">
+                <span class="menu-icon">📸</span>
+                <span class="menu-title">Our Memories</span>
+                <span class="menu-subtitle">Foto foto selama ini</span>
+                <span class="menu-arrow">↗</span>
+            </button>
+
+            <button class="menu-card yellow" onclick="showPage('surprises')">
+                <span class="menu-icon">🎁</span>
+                <span class="menu-title">Surprise</span>
+                <span class="menu-subtitle">Surprise buat moe hihi</span>
+                <span class="menu-arrow">↗</span>
+            </button>
+
+            <button class="menu-card red" onclick="showPage('songs')">
+                <span class="menu-icon">🎧</span>
+                <span class="menu-title">Our songs</span>
+                <span class="menu-subtitle">Songs that remind me of you</span>
+                <span class="menu-arrow">↗</span>
+            </button>
+
+            <button class="menu-card lavender" onclick="showPage('reasons')">
+                <span class="menu-icon">💗</span>
+                <span class="menu-title">Reasons Why I Love You</span>
+                <span class="menu-subtitle">Kenapa seje bisa kepelet moe ya?</span>
+                <span class="menu-arrow">↗</span>
+            </button>
+
+            <button class="menu-card cream" onclick="showPage('christmas')">
+                <span class="menu-icon">🎄</span>
+                <span class="menu-title">Christmas Wish</span>
+                <span class="menu-subtitle">Harapan aku dan kamu di hari Natal ini</span>
+                <span class="menu-arrow">↗</span>
+            </button>
+
+        </div>
+    </section>
+
+</section>
+
+
+<!-- LETTER PAGE -->
+<section id="letter" class="page">
+
+    <button class="back-button" onclick="showPage('home')">
+        ← Back to home
+    </button>
+
+    <div class="page-heading">
+        <span>💌</span>
+        <p class="eyebrow">A  LETTER</p>
+        <h2>Sedikit isi hati aku</h2>
+    </div>
+
+    <div class="letter-envelope" onclick="openLetter()">
+
+        <div class="letter-stamp">♡</div>
+
+        <div class="letter-paper">
+            <span>TO MY FAVOURITE PERSON</span>
+            <h2>Open</h2>
+            <p>with my heart, always</p>
+            <div class="letter-seal">♥</div>
+        </div>
+
+        <p class="click-hint">Click to open</p>
+
+    </div>
+
+    <div id="letterContent" class="actual-letter hidden">
+
+        <p class="handwritten">Dear moe,</p>
+
+        <p>
+          Dear Moe,
+
+Selamat Natal, bb. ♡
+
+Aku mau Natal tahun ini jadi salah satu moment yang bisa kita rayain bareng. Walaupun kamu ngga ngerayain Natal, aku tetap harap kamu bisa ikut ngerasain sedikit jot and warmth dari hari ini. Hehe.
+
+Jujur, aku bingung harus tulis apa dan mulai dari mana. Rasanya terlalu banyak hal yang mau aku ceritain, perasaan yang  aku sendiri gatau cara ungkapinnya. Tapi satu hal yang pengen aku ucapin ke kamu, makasih moe
+
+Makasih ya, Moe, udah jadi bagian dari kehidupan aku selama satu tahun ini eh makasud aku 1 tahun lebih 11 hari hehe... kita awal ketemu ituu desember 14 2025.. Aku masih ngga nyangka kalau hubungan ini bisa sampai di titik ini. Siapa sangka orang random yang aku temun di suatu hari desember, yang dulu menurut aku ngeselin dan selalu aku cuekin sekarang bisa jadi orang yang aku sayang dan paling aku tungguin di hari hari aku?
+
+Di satu tahun ini, kamu jadi bagian dari banyak hal di hidup aku. Dari obrolan random yang ga ada arahnya, jokes, cerita-cerita aneh, atau obrolan nyeleneh,tapi selalu ngeringanin hari hari aku. Aku beneran gratefull banget bisa ketemu kamu dan bisa bareng kamu sampai sekarang, bisa jadi orang yang selalu bareng kamu setiap malem. Aku beneran ga nyangka kalau setiap hari aku bakal diisi sama cowo random yang aku temuin di indo voice tahun lalu. 
+
+Aku suka ada kamu di keseharian aku, aku gabisa deny kalau suara kamu atau ngobrol sama kamu bisa buat aku ngerasa better pas aku lagi sedih.
+
+Aku bukan orang yang bisa show my feelings. Aku lebih kebiasa nyimpen perasaaan aku sendiri, bilang aku oke. Tapi entah kenapa sama kamu aku sedikit lebih berani buat express my feelings atau cuma let my tears flow. Kamu jadi orang yang buat aku ngerasa cukup nyaman untuk aku jadi diri sendiri. Bahkan untuk cry in front of u, maaf kalau aku suka nangis tiba tiba dan ga bilang kenapa, karena aku belum bisa kalau harus terbuka di saat itu. 
+
+One of the things I'll always appreciate about you is how kamu bisa bikin aku simply happy dan buat aku bisa jadi diri aku sendiri sama kamu.
+
+Aku juga mau minta maaf kalau selama ini aku masih sering ada kesalahan, kalau ada perkataan atau sikap aku yang kurang enak. Maaf juga kalau  kadang kadang aku susah ditebak dan aku suka bingung mau lanjut atau ngga. Tapi makasih karena kamu masih mau mempertahankan hubungan ini di saat aku ragu.
+
+I really appreciate everything about us. Kalau harus jujur, pas kita sempet udahan pas september kemarin, aku sedih banget dan aku gatau kenapa aku sedih padahal aku yang minta udahan. dan dari situ,pas malem aku gabisa tidur dan karena itu aku tau kalau aku udah kebiasaan dneger suara kamu tiap malem di temenin. Saat itu, aku punya alasan tersendiri buat minta udahan tapi sebenernya aku ga rela ngelepas kamu, abis keluar dari pois rasanya lansung empty
+aku ga percaya aku beneran udahin semuanya. Tapi makasih banget kamu mau coba buat lanjut dan ga ngelepasin aku. Tiap detik yang udah kita lewatin bareng, ketawa ketiwi kita, cerita cerita, memori yang bakal terus aku inget. Rasanya satu tahun ini campur aduk banget, bannyakkk hal yang aku bingung ceritain dan ungkapinnya. And honestly, I actually enjoy this one year sharing memories with u.
+
+I would love to spend another Christmas with you, another New Year, and all the ordinary days in between. Dan semoga di tahun mendatang, kita bisa jadi diri yang lebih pengertian dan ngertiin satu sama lain lebih lagi.
+
+Aku gatau paragraf aku ini cukup buat ungkapin efek moe ke seje atau ngga, masih banyak hal yang aku gabisa ungkapin. Maaf tulisan aku ini ga sempurna, maybe kedengerannya aneh karena aku jarang ngomong kaya gini tapi trust me i really meant this letter. And maaf yah bahasanya aku masih di campur, kalau tulis surat gini jujur aku krisis kata kata di bahasa indo, ini aja masi ada yang aku pakein translate hehe...
+But I hope, through this letter, kamu bisa ngerti how grateful I am to have met you and how much this past year has meant.
+
+Aku harap di hari Natal ini kamu bisa ikut ngerasain senengnya. Sekarang seje belum bisa pois sama moek huhuuu, TAPI TAPII gapapa moekk. besok akyu pulang.
+
+Happy one year together, cinta. semoga kita bisa lebih saling mengerti di tahun yang mendatang
+
+
+
+        </p>
+
+        <p class="handwritten">
+                Lastly, Selamat Natal sayang.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- MEMORIES PAGE -->
+<section id="memories" class="page">
+
+    <button class="back-button" onclick="showPage('home')">
+        ← Back to home
+    </button>
+
+    <div class="page-heading">
+        <span>📷</span>
+        <p class="eyebrow">Foto foto kita selama tahun ini tapi maaf yah kalaua ada foto yang burem hehe</p>
+        <h2>A glimpse of us</h2>
+    </div>
+
+    <div class="polaroid-grid">
+         <div class="polaroid rotate-right">
+            <img src="67 nemo.png" alt="desember 2025">
+            <p>22/12/2025</p>
+            <p>Nama couple yang keberapa ya ini? kedua kayanya</p>
+            <small>Ini foto yang aku punya pas desember huuuhu, gajelas fotonya tapi gapapa yahhh hehehe ini psas moe mau make nama nemo yang aku kasiiih, pas ini juga moe era suka bilang bawell.</small>
+        </div>
+        <div class="polaroid rotate-left">
+            <img src="nama lychee dan cherry.png" alt="January">
+            <P>10/1/2026</P>
+            <p>Buah buahan</p>
+            <small>Nama couple buah buahan hehe, kamu lychee aku cherryy. inzy sirsak hm.</small>
+        </div>
+        <div class="polaroid rotate-left">
+            <img src="IMG_0521.png" alt="January">
+            <P>14/1/2026</P>
+            <p>Moe tuaaa</p>
+            <small>ava yang aku beliin nemo di tahun 2026, jelek banget hehe tapi gapapa kok moe aku tida ilfeel.</small>
+        </div>
+         <div class="polaroid rotate-right">
+            <img src="di peluk backburner.png" alt="Febuary">
+            <p>31/1/2026</p>
+            <p>Sejek di peluukk bocahh</p>
+            <small>ini pas aku di peluk bocah random, moe di belakang iri dengki kayanya gabisa meluk aku.</small>
+        </div>
+        <div class="polaroid rotate-right">
+            <img src="wartakjil.png" alt="march">
+            <p>20/2/2026</p>
+            <p>Moe mau jatoh ke aer tapi ga jatoh?</p>
+            <small>Ini pas moe pake baju saweria terus aku gadibolehin scan tapi udah ke scan sihh...</small>
+        </div>
+
+         <div class="polaroid rotate-right">
+            <img src="babi fotoshut.png" alt="march">
+            <p>21/2/2026</p>
+            <p>Ava baboi moee, foto bareng sama seyekk</p>
+            <small>lucu banget baboiii, ini pas kita poto di booth idv♡ disini aku putih bgt ternyata kaya tepung</small>
+        </div>
+         <div class="polaroid rotate-right">
+            <img src="vd pertama.png" alt="april">
+            <p>21/2/2026</p>
+            <p>VD pertama sama moee</p>
+            <small>pertama kali main vd sama moek levelnya masi kluyut kluyut, sekarang aku udah jago moenya engga wle.</small>
+        </div>
+         <div class="polaroid rotate-right">
+            <img src="moe seje dum dum.png" alt="may">
+            <p>1/5/2026</p>
+            <p>Foto pertama kita di bulan maret</p>
+            <small>moe dan seje dumdummm, ava cewe yang dulu di banggain moekk</small>
+        </div>
+         <div class="polaroid rotate-right">
+            <img src="abrakdbar.png" alt="may">
+            <p>5/6/2026</p>
+            <p>Moe dan seze abrakadabraa</p>
+            <small>ini nama cp ke berapa ya moee?, ava moe nyering banget woii. maaf qualitynya jelekk banget yaa</small>
+        </div>
+         <div class="polaroid rotate-right">
+            <img src="ava couple cowo.jpg" alt="may">
+            <p>5/7/2026</p>
+            <p>Ava couple pertama di buatin moee</p>
+            <small>Moe tiba tiba buat ava cp woi warna ungu, matchingan sama moee woiiiiiiiiiiiikk.</small>
+         </div>
+         <div class="polaroid rotate-right">
+            <img src="pubg moe.png" alt="june">
+            <p>5/23/2026</p>
+            <p>Moe ajak aku main pubg</p>
+            <small>Game anehh susahh, tapi seru soalnya main sm moe hihi.</small>
+        </div>
+         <div class="polaroid rotate-right">
+            <img src="before.png" alt="june">
+            <p>6/2/2026</p>
+            <p>Foto pertama kita di bulan ke 6 ini</p>
+            <small>Ini nama couple legend banget moek, before after hehee idenya moe bagus sama aku pake ava yg dibuatin moe woii.</small>
+        </div>
+         <div class="polaroid rotate-right">
+            <img src="image.jpg" alt="july">
+            <p>6/23/2026</p>
+            <p>Foto pas kita maen twenty one hehe</p>
+            <small>Disini kamu yang fotoin, baguss. Ini game kentut tapi aku suka mainnya sama moe walau di belah mulu ama piso kentut</small>
+        </div>
+         <div class="polaroid rotate-right">
+            <img src="aer aer.png" alt="august">
+            <p>7/22/2026</p>
+            <p>Pas kita main game mirip raft inii</p>
+            <small>Ini gamenya asik, tapi ga nyampe 100 hari huhu soalnya ngantukkk, next time kita coba lagii ampe 100 hari.</small>
+        </div>
+         <div class="polaroid rotate-right">
+            <img src="RobloxScreenShot20261212_175656104.png" alt="september">
+            <p>Moe dan eje epep</p>
+            <small>huhuuu aku gaada foto di bulan agustuss jadi aku masukin ini aja hehee.</small>
+        </div>
+         <div class="polaroid rotate-right">
+            <img src="trelor.jpg" alt="october">
+            <p>Moe jadi telor kuningg kaya bayi bajang</p>
+            <small>aku ngngga ada foto di september moee oo, jadi aku taro ini aja hehee.. kamu inget ga pas aku foto ini.</small>
+        </div>
+           <div class="polaroid rotate-left">
+                <img src="8457599731_8356562067_1791289287063.png"November 6 2026>
+            <p>6/10/2026</p>
+            <p>Disini foto pas kita balikan? hehe kamu ajak aku main idv♡</p>
+            <small>pas disini aku lagi sedih banget tapi pas main sama moe dan ngomong sama moe lagi aku lumayan jadi seneng..</small>
+        </div>
+          <div class="polaroid rotate-left">
+                <img src="hutan ga di gerobak.png".png alt=November 6 2026>
+            <p>15/11/2026</p>
+            <p>Kita main hutan</p>
+            <small>Sekarang mulai ganti ke hutann moenya jarang main idv, tapi gapapa soalnya sama aja hehehe.</small>
+        </div>
+         <div class="polaroid rotate-left">
+                <img src="hutan di gerobak.png" November 6 2026>
+            <p>1/12/2026</p>
+            <p>Hutan lagi tapi di bulan ke 12♡</p>
+            <small>Aku di gerobakin moee, hutan asik juga lama lama kalau main ama moe doang tapi,</small>
+        </div>
+         <div class="polaroid rotate-left">
+                <img src="ngangkang.jpg"  November 6 2026>
+            <p>2/12/2026</p>
+            <p>Game kentutt</p>
+            <small>Game ini kentut banget huu, tapi ini lucu bgt jujur hehehe bisa split gitu woiii. ini detik detik sebelum jatoh terus ngulang ke awall</small>
+        </div>
+         <div class="polaroid rotate-right">
+            <img src="di tgemp;at afk.png" alt="Desember">
+            <p>14/12/2026</p>
+            <p>Ulang lagi di idv</p>
+            <small>Di hari ini kita pas satu tahun barengg, 14 desember sama kaya tanggal kita ketemu pertama dimana aku muach2 in kamu hehe. Dan ini di tempat yang sama tapi beda tahunn.</small>
+         </div>
+         <div class="polaroid rotate-right">
+            <img src="photobooth.png" alt="Desember">
+            <p>14/12/2026</p>
+            <p>Ini jugaa recreate yang foto babi itu hehehehe</p>
+            <small>Tempatnya sama tapi beda ava ama moenya ga emotttt, sejenya juga ngga sih hehe</small>
+         </div>
+          <div class="polaroid rotate-right">
+            <img src="HOROR.png" alt="Desember">
+            <p>15/12/2026</p>
+            <p>Game horor kentut sama moek</p>
+            <small>Ini game nyebelin woi aku mulu yg di jumpscare pen tak tabokkkkkkkkkkkkkkkkkkkkk</small>
+         </div>
+          <div class="polaroid rotate-right">
+            <img src="photobooth.png" alt="Desember">
+            <p>15/12/2026</p>
+            <p>>Oncam waktu itu sblm yaya pegi woi</p>
+            <small>gadapet foto moe mancing jd pake ini aja dehhh heheh muka moe aman kok ga aib.</small>
+         </div>
+
+    <p class="handwritten memory-ending">
+        dann banyakk lagi nanti....
+    </p>
+
+</section>
+
+
+<!-- SURPRISE PAGE -->
+<section id="surprises" class="page">
+
+    <button class="back-button" onclick="showPage('home')">
+        ← Back to home
+    </button>
+
+
+>
+  <div class="garden-container">
+
+    <p class="garden-label">Hadiah kecil buat moei</p>
+    <h2 class="garden-title">Garden imut buat moeeee</h2>
+    <p class="garden-subtitle">
+     kayanya lucu kalu aku bikinin ini hehe, walau stress bikinnya..
+    </p>
+
+    <div class="garden-scene" id="gardenScene">
+
+      <div class="garden-glow"></div>
+
+      <div class="bouquet" id="bouquet">
+
+        <div class="flower flower-one">
+          <div class="stem"></div>
+          <div class="flower-head">
+            <span class="petal p1"></span>
+            <span class="petal p2"></span>
+            <span class="petal p3"></span>
+            <span class="petal p4"></span>
+            <span class="petal p5"></span>
+            <span class="flower-center"></span>
+          </div>
+        </div>
+
+        <div class="flower flower-two">
+          <div class="stem"></div>
+          <div class="flower-head">
+            <span class="petal p1"></span>
+            <span class="petal p2"></span>
+            <span class="petal p3"></span>
+            <span class="petal p4"></span>
+            <span class="petal p5"></span>
+            <span class="flower-center"></span>
+          </div>
+        </div>
+
+        <div class="flower flower-three">
+          <div class="stem"></div>
+          <div class="flower-head">
+            <span class="petal p1"></span>
+            <span class="petal p2"></span>
+            <span class="petal p3"></span>
+            <span class="petal p4"></span>
+            <span class="petal p5"></span>
+            <span class="flower-center"></span>
+          </div>
+        </div>
+
+        <div class="flower flower-four">
+          <div class="stem"></div>
+          <div class="flower-head">
+            <span class="petal p1"></span>
+            <span class="petal p2"></span>
+            <span class="petal p3"></span>
+            <span class="petal p4"></span>
+            <span class="petal p5"></span>
+            <span class="flower-center"></span>
+          </div>
+        </div>
+
+        <div class="flower flower-five">
+          <div class="stem"></div>
+          <div class="flower-head">
+            <span class="petal p1"></span>
+            <span class="petal p2"></span>
+            <span class="petal p3"></span>
+            <span class="petal p4"></span>
+            <span class="petal p5"></span>
+            <span class="flower-center"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="garden-particles" id="gardenParticles"></div>
+    </div>
+
+    <p class="garden-hint" id="gardenHint">
+      Deng deng deng
+    </p>
+
+    <button class="garden-button" id="bloomButton">
+      Siram biarr bunganya mekar
+    </button>
+
+    <div class="garden-message hidden" id="gardenMessage">
+      <p class="message-small">Cuma buat moei</p>
+      <h3>Bunga buat moee hiihiihiihii❤️.</h3>
+      <p>
+        Aku gabisa kasi bunga ke moek,
+        Jadi aku kasih disini aja dehhhh, 
+        Lucu gaa lucu kan kaya aku hehehwh.
+      </p>
+
+      <button class="garden-button second-button" id="finalMessageButton">
+        Satu hal lagi...
+      </button>
+    </div>
+
+    <div class="garden-final hidden" id="gardenFinal">
+      <p>Akuuu...</p>
+      <h3>lopyuuin moeiii.</h3>
+      <span>love u moekk. ♡</span>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- SONGS PAGE -->
+<section id="songs" class="page">
+
+    <button class="back-button" onclick="showPage('home')">
+        ← Back to home
+    </button>
+
+    <div class="page-heading">
+        <span>🎧</span>
+        <p class="eyebrow">Our songs</p>
+        <h2>Lagunya buat aku inget moe gatau kenapa hehe</h2>
+    </div>
+
+    <div class="song-list">
+
+        <div class="song">
+            <span>🎵</span>
+            <div>
+                <b>Hey lover</b>
+                <p>The Daughters of Eve</p>
+            </div>
+            <span>♡</span>
+        </div>
+
+        <div class="song">
+            <span>🎵</span>
+            <div>
+                <b>You & I</b>
+                <p>Diego Gonzalez</p>
+            </div>
+            <span>♡</span>
+        </div>
+
+        <div class="song">
+            <span>🎵</span>
+            <div>
+                <b>Falling in love</b>
+                <p>Cigarettes Aftee Sex</p>
+            </div>
+            <span>♡</span>
+        </div>
+
+    </div>
+
+    <p class="handwritten">lagu lagu tentang kita ♡</p>
+
+</section>
+
+
+<!-- REASONS WHY I LOVE YOU -->
+<section id="reasons" class="page">
+
+    <button class="back-button" onclick="showPage('home')">
+        ← Back to home
+    </button>
+
+    <div class="page-heading">
+        <span>💗</span>
+        <p class="eyebrow">Hal hal yang aku suka dari kamu</p>
+        <h2>kok bis ya sejek kepelet moek?</h2>
+        <p>click one by one.</p>
+    </div>
+
+    <div class="love-intro">
+        <p>Sebenernya ada lebih banyak sih,</p>
+        <p>tapi ini cuma beberapa soalnya sisanya rahasia...</p>
+    </div>
+
+    <div class="love-reasons">
+
+        <button class="love-card" onclick="reason(this)">
+            <span>01</span>
+            <b>Moe lucu </b>
+            <div class="love-message">
+               Kamu gampang bikin aku ketawa sama selalu bisa ngelibur aku kalau lagi sedih.
+            </div>
+            <small>tap to open ♡</small>
+        </button>
+
+        <button class="love-card" onclick="reason(this)">
+            <span>02</span>
+            <b>Kamu dewasa menurut aku</b>
+            <div class="love-message">
+                Aku jarang ketemu cowo kaya kamu, kamu nerima saran dan kamu orangnya ga impulsive, kamu respect boundaries aku.
+            </div>
+            <small>tap to open ♡</small>
+        </button>
+
+        <button class="love-card" onclick="reason(this)">
+            <span>03</span>
+            <b>Kamu sabar kalau sama sze</b>
+            <div class="love-message">
+                Kamu selalu sabar ngadepin kalau aku lagi bedmud, dan gapernah marah tanpa alasan yang jelas sama aku.
+            </div>
+            <small>tap to open ♡</small>
+        </button>
+
+        <button class="love-card" onclick="reason(this)">
+            <span>04</span>
+            <b>Kamu ngga nuntut aku </b>
+            <div class="love-message">
+                Karena kamu ga pernah nuntut aku harus gimana, kamu bolehin aku jadi diri sendiri. 
+            </div>
+            <small>tap to open ♡</small>
+        </button>
+
+        <button class="love-card" onclick="reason(this)">
+            <span>05</span>
+            <b>Kamu selalu ada waktu buat aku</b>
+            <div class="love-message">
+                Kamu selalu bisa pois sama aku atau main sama aku setiap hari dan kamu always the one yang ajak aku.
+            </div>
+            <small>tap to open ♡</small>
+        </button>
+
+        <button class="love-card" onclick="reason(this)">
+            <span>06</span>
+            <b>Kamu engga gampang ngambek</b>
+            <div class="love-message">
+                Kamu selalu ngerti dan ngga ngambekan.
+            </div>
+            <small>tap to open ♡</small>
+        </button>
+        
+        <button class="love-card" onclick="reason(this)">
+            <span>07</span>
+            <b>Kita sama sama aneh hehe</b>
+            <div class="love-message">
+                Kamu aneh tapi lucu
+            </div>
+            <small>tap to open ♡</small>
+        </button>
+        
+        <button class="love-card" onclick="reason(this)">
+            <span>08</span>
+            <b>Kamu respect keputusan aku</b>
+            <div class="love-message">
+                Kamu selalu nerima keputusan aku mau gimana dan ga pernah maksa aku.
+            </div>
+            <small>tap to open ♡</small>
+        </button>
+        
+        <button class="love-card" onclick="reason(this)">
+            <span>09</span>
+            <b>Kamu selalu paham situasi aku </b>
+            <div class="love-message">
+               Kamu selalu ngerti my situation dan gimana harus react. 
+            </div>
+            <small>tap to open ♡</small>
+        </button>
+
+        <button class="love-card" onclick="reason(this)">
+            <span>10</span>
+            <b>Sifat kamu</b>
+            <div class="love-message">
+                Aku suka attitude kamu
+            </div>
+            <small>tap to open ♡</small>
+        </button>
+            
+        <button class="love-card" onclick="reason(this)">
+            <span>12</span>
+            <b>Tutur kata kamu</b>
+            <div class="love-message">
+               Aku suka cara bicara, pemilihan kata dan pokoknya tutur kata kamu aku suka. 
+            </div>
+            <small>tap to open ♡</small>
+        </button>
+
+        <button class="love-card" onclick="reason(this)">
+            <span>13</span>
+            <b>Kepercayaan kamu ke aku</b>
+            <div class="love-message">
+                Kamu selalu percaya sama aku.
+            </div>
+            <small>tap to open ♡</small>
+        </button>
+        
+        <button class="love-card" onclick="reason(this)">
+            <span>14</span>
+            <b>Kamu listener yang amazing</b>
+            <div class="love-message">
+               Kamu mau dengerin semua yang aku omongin dan ya intinya kamu a very good listener aku gatau jelasinnya hehe.
+            </div>
+            <small>tap to open ♡</small>
+        </button>
+        
+        <button class="love-card" onclick="reason(this)">
+            <span>15</span>
+            <b>Kamu engga nuntut aku buat selalu ada</b>
+            <div class="love-message">
+                Kamu selalu ngerti kalau aku lagi sibuk kerja atau belajar, selalu nunggu aku selesaiin.
+            </div>
+            <small>tap to open ♡</small>
+        </button>
+        
+        <button class="love-card" onclick="reason(this)">
+            <span>16</span>
+            <b>Kamu engga pernah nyerah sama aku</b>
+            <div class="love-message">
+                Dari awal kamu yang ngejar aku, coba ajak aku ngomong dll wallau awalnya aku gaau ngomong sama kamu. 
+            </div>
+            <small>tap to open ♡</small>
+        </button>
+        
+        <button class="love-card" onclick="reason(this)">
+            <span>17</span>
+            <b>Kamu selalu bantu isi hari aku</b>
+            <div class="love-message">
+                Ada moe bikin sze ga se lonely itu.
+            </div>
+            <small>tap to open ♡</small>
+        </button>
+        
+        <button class="love-card" onclick="reason(this)">
+            <span>18</span>
+            <b>Humor kamu </b>
+            <div class="love-message">
+                Menurut aku humor kamu lucu banget hehe aneh tapi lucu.
+            </div>
+            <small>tap to open ♡</small>
+        </button>
+        
+        <button class="love-card" onclick="reason(this)">
+            <span>19</span>
+            <b>Moe pinter nyari game robblox and mostly jago</b>
+            <div class="love-message">
+                Kamu selalu ada game buat kita main hehe walau kadang kadang gada, trs gatau kenapa kamu keknya bisa semua. 
+            </div>
+            <small>tap to open ♡</small>
+        </button>
+        
+        <button class="love-card" onclick="reason(this)">
+            <span>20</span>
+            <b>Aku suka obrolan kita</b>
+            <div class="love-message">
+                Walau obrolan kita ga nyambung, aneh, gada arahnya tapi aku suka aja. 
+            </div>
+            <small>tap to open ♡</small>
+        </button>
+         <button class="love-card" onclick="reason(this)">
+            <span>21</span>
+            <b>Kamu bisa aku trust</b>
+            <div class="love-message">
+              Kamu responsible, aku ngerasa kamu orang yang bsia aku trust. 
+            </div>
+            <small>tap to open ♡</small>
+        </button>
+    </div>
+
+    <p class="handwritten love-ending">
+       dann ini cuma beberapa hehe... ♡
+    </p>
+
+</section>
+
+
+<!-- CHRISTMAS PAGE -->
+<section id="christmas" class="page">
+
+    <button class="back-button" onclick="showPage('home')">
+        ← Back to home
+    </button>
+
+    <div class="final-card">
+
+        <div class="big-tree">🎄</div>
+
+        <p class="eyebrow">Ini bagian terakhirr</p>
+
+        <h2>Merry Christmas,<br><i>sayang.</i></h2>
+
+        <p>
+           Harapan aku di natal tahun inii,
+           semoga kita berdua bisa terus lanjut jadi individu yang much better yaa
+           dan awal tahun 2027 bisa kita jalanin bareng bareng sampai kedepannya.
+
+           Semoga di natal tahun ini kita berdua bisa saling refleksi,
+           hal hal yang sebelumnya kurang enak bisa kita perbaiki bareng.
+           Dan semoga kamu bisa ngerasain natal itu sehangat apa lewat kado aku ini,
+           pokoknya tahun ini kita udah lewatin bareng bareng, setiap hari bareng.
+           Dan aku mau bilang makasih untuk itu sekali lagi.
+
+        </p>
+
+        <div class="handwritten">With love, always ♡</div>
+
+        <div class="final-stars">✦ ❄ ✦ ❄ ✦</div>
+
+    </div>
+
+</section>
+
+
+<footer>
+    <p>♡ khusus moe</p>
+    <p>December 25 · 2026</p>
+</footer>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
